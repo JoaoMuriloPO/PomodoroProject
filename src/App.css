@@ -1,0 +1,267 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: sans-serif;
+  background: #f9fafb;
+  color: #111;
+}
+body.dark {
+  background: #111;
+  color: #f9fafb;
+}
+
+/* Containers */
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Botões tema e controles */
+.theme-button,
+.controls button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+.theme-button:hover,
+.controls button:hover {
+  background: #eee;
+}
+body.dark .theme-button,
+body.dark .controls button {
+  background: #333;
+  color: #fff;
+  border: 1px solid #555;
+}
+body.dark .theme-button:hover,
+body.dark .controls button:hover {
+  background: #444;
+}
+
+/* Timer */
+.main {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 200px;
+}
+.timer-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.progress-wrapper {
+  position: relative;
+}
+.time-display {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 48px;
+  font-weight: bold;
+}
+
+/* Ciclos */
+.cycles-section {
+  text-align: center;
+  align-items: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.cycles-count {
+  font-size: 36px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+/* Fundo do modal */
+.settings-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+}
+/* Fundo semi-transparente */
+.settings-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+}
+
+/* Janela do modal */
+.settings-modal {
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Tema escuro */
+body.dark .settings-modal {
+  background-color: #1a1a1a;
+  color: #f5f5f5;
+}
+
+/* Título do modal */
+.settings-modal h2 {
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Inputs organizados */
+.settings-inputs {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  display: grid;
+  gap: 12px;
+}
+
+/* Botões */
+.modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.modal-buttons button {
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* Cancelar */
+.btn-cancel {
+  background-color: #eee;
+}
+
+body.dark .btn-cancel {
+  background-color: #444;
+  color: #fff;
+}
+
+/* Salvar */
+.btn-save {
+  background-color: #3b82f6;
+  color: #fff;
+}
+
+.btn-save:hover {
+  background-color: #2563eb;
+}
+
+/* Container do input */
+.number-input-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  background-color: #fff;
+}
+
+/* Tema escuro */
+body.dark .number-input-label {
+  border: 1px solid #555;
+  background-color: #222;
+  color: #f5f5f5;
+}
+
+/* Texto do label */
+.number-input-text {
+  color: #555;
+}
+
+body.dark .number-input-text {
+  color: #f5f5f5;
+  padding: 1px;
+}
+
+/* Campo de número */
+.number-input-field {
+  width: 60px;
+  text-align: right;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+}
+
+body.dark .number-input-field {
+  border: 1px solid #555;
+  background-color: #333;
+  color: #f5f5f5;
+}
+/* Botão de abrir o modal */
+.settings-button {
+  border-radius: 16px;
+  border: 1px solid #ddd;
+  padding: 6px 12px;
+  font-size: 14px;
+  background-color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+/* Hover */
+.settings-button:hover {
+  background-color: #f0f0f0;
+}
+
+/* Tema escuro */
+body.dark .settings-button {
+  border: 1px solid #555;
+  background-color: #222;
+  color: #f5f5f5;
+}
+
+body.dark .settings-button:hover {
+  background-color: #333;
+}
